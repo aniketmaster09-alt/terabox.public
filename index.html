@@ -54,11 +54,11 @@
                 <div class="space-y-3 text-sm">
                     <div class="bg-white p-3 rounded border">
                         <strong class="text-blue-600">Direct Streaming:</strong><br>
-                        <code class="text-xs bg-gray-100 px-2 py-1 rounded mt-1 inline-block break-all">https://terabox-public.netlify.app/?stream=TERABOX_URL</code>
+                        <code class="text-xs bg-gray-100 px-2 py-1 rounded mt-1 inline-block break-all">https://aniketmaster09-alt.github.io/terabox.public/?stream=TERABOX_URL</code>
                     </div>
                     <div class="bg-white p-3 rounded border">
                         <strong class="text-purple-600">Direct Download:</strong><br>
-                        <code class="text-xs bg-gray-100 px-2 py-1 rounded mt-1 inline-block break-all">https://terabox-public.netlify.app/?download=TERABOX_URL</code>
+                        <code class="text-xs bg-gray-100 px-2 py-1 rounded mt-1 inline-block break-all">https://aniketmaster09-alt.github.io/terabox.public/?download=TERABOX_URL</code>
                     </div>
                 </div>
                 <p class="text-xs text-green-600 mt-3">Replace TERABOX_URL with your actual TeraBox link</p>
@@ -181,7 +181,7 @@
             try {
                 const { token, timestamp } = generateToken();
                 
-                const response = await fetch(`https://www.downterabox.com/api/fetch-video?token=${token}&t=${timestamp}`, {
+                const response = await fetch(`https://playterabox.com/api/fetch-video?token=${token}&t=${timestamp}`, {
                     method: 'POST',
                     headers: { 'Content-Type': 'application/json' },
                     body: JSON.stringify({ 
